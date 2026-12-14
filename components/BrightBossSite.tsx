@@ -706,7 +706,7 @@ export function BrightBossSite() {
                 <span>{splitChars("KAKAD")}</span>
               </h1>
               <p className="hero-subline">
-                I do independent ML research and build AI agents, local inference tools, and open-weight models from scratch. I write about the mechanisms, bugs, and lessons along the way.
+                I do independent ML research and build bare-metal C++20 NPU/GPU tools, AI agents, local inference engines, and open-weight models from scratch. I write about the mechanisms, bugs, and lessons along the way.
               </p>
               <div className="hero-actions">
                 <a ref={openStoryRef} href="#made" onClick={scrollTo("made")} className="magnetic primary-action" data-cursor="link">
@@ -954,7 +954,7 @@ export function BrightBossSite() {
 
           <section id="now" className="now-section">
             <div className="section-head">
-              <p className="eyebrow fade-line">now / updated <time dateTime="2026-11-27">27 Nov 2026</time></p>
+              <p className="eyebrow fade-line">now / updated <time dateTime="2026-12-15">15 Dec 2026</time></p>
               <h2 className="word-reveal" aria-label="Current loop.">
                 {splitWords("Current loop.")}
               </h2>

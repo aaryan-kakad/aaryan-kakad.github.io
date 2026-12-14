@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">PulseMon — bare-metal Windows performance monitor for x64 and ARM64</title>
+  <desc id="desc">Architecture card for PulseMon showing zero-dependency single-executable Windows performance monitoring via Kernel ETW game FPS and 1% lows, direct CPUID and APERF/MPERF telemetry, and cascading multi-source thermal and power sensors.</desc>
+  <rect width="1200" height="800" fill="#fff7c8"/>
+  <g fill="none" stroke="#111027" stroke-opacity=".08"><path d="M0 200H1200M0 400H1200M0 600H1200M200 0V800M400 0V800M600 0V800M800 0V800M1000 0V800"/></g>
+  <g font-family="monospace" fill="#111027">
+    <text x="72" y="100" font-size="20" letter-spacing="4">C++20 / NATIVE X64 + ARM64 SINGLE EXECUTABLES</text>
+    <text x="68" y="204" font-size="92">PulseMon</text>
+    <text x="72" y="260" font-size="25">Bare-metal Windows performance monitor with zero runtimes or DLLs.</text>
+    <rect x="72" y="328" width="1056" height="340" rx="8" fill="#111027"/>
+    <g fill="#fff7c8" font-size="20">
+      <text x="112" y="380" fill="#8dff7a">KERNEL &amp; HARDWARE TELEMETRY  (ZERO DLL INJECTION)</text>
+      <text x="112" y="438">01  Frametime Kernel ETW (DXGI/D3D9/DxgKrnl) + RTSS · 1% / 0.1% lows</text>
+      <text x="112" y="478">02  CPU Core  CPUID · NtQuerySystemInformation · APERF/MPERF clocks</text>
+      <text x="112" y="518">03  Thermals  HWiNFO SHM2 · LHM WMI · EMI RAPL · AMD APU · PawnIO</text>
+      <text x="112" y="558">04  Logging   Live frametime oscilloscope + CSV benchmark capture</text>
+      <text x="112" y="598" fill="#ffef63">05  Binaries  PulseMon-x64.exe + PulseMon-arm64.exe (SHA256SUMS)</text>
+      <text x="112" y="638" fill="#8dff7a">ANTI-CHEAT SAFE  |  ZERO INSTALLER  |  V1.0.5 DUAL-ARCH RELEASE</text>
+    </g>
+    <text x="72" y="734" font-size="19">INTEL · AMD X64  /  SNAPDRAGON X ARM64  /  WINDOWS 10 &amp; 11</text>
+  </g>
+</svg>

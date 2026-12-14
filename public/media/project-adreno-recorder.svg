@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">AdrenoRecorder — native Windows 11 ARM64 Qualcomm Adreno VPU recorder</title>
+  <desc id="desc">Architecture card for AdrenoRecorder showing a 541 KB native ARM64 C++20 gameplay and screen recorder binding strictly to Qualcomm Adreno VPU HEVC hardware encoding with sub-1% CPU and -1.2% game FPS impact.</desc>
+  <rect width="1200" height="800" fill="#fff7c8"/>
+  <g fill="none" stroke="#111027" stroke-opacity=".08"><path d="M0 200H1200M0 400H1200M0 600H1200M200 0V800M400 0V800M600 0V800M800 0V800M1000 0V800"/></g>
+  <g font-family="monospace" fill="#111027">
+    <text x="72" y="100" font-size="20" letter-spacing="4">C++20 / NATIVE WINDOWS 11 ARM64 (AA64)</text>
+    <text x="68" y="204" font-size="88">AdrenoRecorder</text>
+    <text x="72" y="260" font-size="25">541 KB standalone recorder locked strictly to Qualcomm Adreno VPU.</text>
+    <rect x="72" y="328" width="1056" height="340" rx="8" fill="#111027"/>
+    <g fill="#fff7c8" font-size="20">
+      <text x="112" y="380" fill="#8dff7a">ZERO-COPY QUALCOMM VPU PIPELINE  (NO SILENT CPU FALLBACK)</text>
+      <text x="112" y="438">01  Capture   WGC 3-buffer pool + DXGI Auto SR fallback</text>
+      <text x="112" y="478">02  Scale     Hardware ID3D11VideoProcessor + optional SGSR v1</text>
+      <text x="112" y="518">03  Encode    QCOM Hardware Encoder - HEVC (8-surface NV12 ring)</text>
+      <text x="112" y="558">04  Audio     WASAPI loopback -&gt; 48 kHz AAC-LC (256-320 kbps)</text>
+      <text x="112" y="598" fill="#ffef63">05  Budget    Sub-1% CPU · -1.2% game FPS · 0 drops on res switch</text>
+      <text x="112" y="638" fill="#8dff7a">MIT LICENSE  |  WINDOWS-11-ARM CI  |  STATIC /MT ZERO DLLS</text>
+    </g>
+    <text x="72" y="734" font-size="19">SNAPDRAGON X PLUS / ELITE  /  QUALCOMM ADRENO VPU  /  V1.2.0</text>
+  </g>
+</svg>

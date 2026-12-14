@@ -3,7 +3,7 @@ import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 
 const title = "Aaryan Kakad";
-const description = "Aaryan Kakad is an independent ML researcher and builder creating Weight-Space Programming papers, AI agents, local inference tools, and open-weight models from scratch.";
+const description = "Aaryan Kakad is an independent ML researcher and systems engineer building Weight-Space Programming papers, bare-metal C++20 NPU/GPU tools, AI agents, Rust inference engines, and open-weight models from scratch.";
 const siteUrl = "https://aaryan-kakad.github.io";
 const googleAnalyticsId = "G-E41VNBFVWM";
 
@@ -56,6 +56,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       "machine learning",
       "weight-space programming",
       "quantization",
+      "C++20",
+      "NPU systems",
+      "DirectX 11",
+      "Windows ARM64",
       "AI agents",
       "local inference",
       "Rust",

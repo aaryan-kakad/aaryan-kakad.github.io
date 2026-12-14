@@ -255,22 +255,24 @@ export const articles: ArticleItem[] = [
     href: "https://medium.com/@kakadaaryan10/i-built-qwen-3-5-from-scratch-in-rust-it-silently-broke-6772ebf6c5d7"
   },
   {
-    id: "agent-communication",
-    title: "can two AI agents communicate without using a language?",
-    topic: "agents / theory",
-    date: "2026-10-16",
-    dateLabel: "16 Oct 2026",
-    summary: "Humans have no choice but to compress thought through natural language. Why do we force AI agents through the same bottleneck when they can share latent state directly?",
-    href: "https://medium.com/@kakadaaryan10/can-two-ai-agents-communicate-without-using-a-language-3eb5dd0fee1d"
+    id: "just-build-it",
+    title: "stop searching. just build it.",
+    topic: "builder ethos",
+    date: "2026-11-27",
+    dateLabel: "27 Nov 2026",
+    label: "ethos",
+    summary: "Why waiting for the perfect existing tool wastes more time than building the exact mechanism you need from scratch—the mindset behind shipping custom C++20 hardware tools, models, and studios.",
+    href: "https://medium.com/@kakadaaryan10/stop-searching-just-build-it-6e845f6e96b8"
   },
   {
-    id: "deepseek",
-    title: "deepseek v4.1 flash’s alien architecture explained.",
-    topic: "model architecture",
-    date: "2026-09-10",
-    dateLabel: "10 Sep 2026",
-    summary: "A walkthrough of compressed attention, shared caches, and the different work a model does when reading versus generating. The thread running through it: memory is a central constraint for long agent runs.",
-    href: "https://medium.com/@kakadaaryan10/890-bytes-is-what-deepseek-v4-1-flash-needs-to-store-one-token-cf4a9643ae60"
+    id: "nanbeige-3b",
+    title: "decoding the architecture and training pipeline of nanbeige 4.3 3B",
+    topic: "small models / architecture",
+    date: "2026-12-11",
+    dateLabel: "11 Dec 2026",
+    label: "new",
+    summary: "How a 3B parameter model beats a 120B model on the AA Intelligence Index—a raw, plain-English technical breakdown of Nanbeige 4.3 3B's architecture and training pipeline.",
+    href: "https://medium.com/@kakadaaryan10/this-3b-model-is-beating-a-120b-model-on-the-aa-intelligence-index-acef310d6527"
   }
 ];
 
@@ -307,6 +309,22 @@ const allWorkItems: WorkItem[] = [
     href: "https://github.com/AKMessi/vex",
     links: [
       { href: "https://github.com/AKMessi/vex", label: "open repo (100+ ★)" }
+    ],
+    tier: "flagship"
+  },
+  {
+    id: "npu-play",
+    number: "03",
+    title: "npu-play",
+    kind: "C++20 Hexagon NPU upscaler",
+    sentence: "Real-time neural game upscaling on the Qualcomm Hexagon NPU with <1 ms GPU overhead.",
+    detail: "Native Windows 11 ARM64 C++20 real-time game upscaler (MIT) offloading neural super-resolution to the 45 TOPS Qualcomm Hexagon HTP NPU via QNNExecutionProvider with strict zero-CPU-fallback enforcement. Uses a 3-slot async GPU‖NPU pipeline (0.76 ms GPU, 4.1 ms NPU, ~94% Adreno iGPU headroom free), Adreno TBDR DiscardView, zero DLL injection (anti-cheat safe across DX9–12, Vulkan, OpenGL & emulators), and a zero-Python C++20 ONNX protobuf rewriter with SHA-256-cached QNN contexts.",
+    image: "/media/project-npu-play.png",
+    imageAlt: "npu-play 4-way Mad Max comparison against Native 900p and Windows Auto SR showing 0.76 ms GPU and 4.1 ms Hexagon NPU HUD telemetry",
+    href: "https://github.com/AKMessi/npu-game-upscaler",
+    links: [
+      { href: "https://github.com/AKMessi/npu-game-upscaler/releases/latest", label: "ARM64 release (v1.0.1)" },
+      { href: "https://github.com/AKMessi/npu-game-upscaler", label: "open repo" }
     ],
     tier: "flagship"
   },
@@ -361,6 +379,54 @@ const allWorkItems: WorkItem[] = [
     tier: "flagship"
   },
   {
+    id: "adreno-recorder",
+    number: "07",
+    title: "AdrenoRecorder",
+    kind: "C++20 ARM64 Adreno VPU recorder",
+    sentence: "541 KB native ARM64 gameplay recorder locked strictly to Qualcomm Adreno VPU.",
+    detail: "Zero-bloat standalone Windows 11 ARM64 (AA64) C++20 gameplay & screen recorder (MIT) built for Snapdragon X Plus / Elite PCs. Strictly binds QCOM Hardware Encoder - HEVC via zero-copy WGC → hardware ID3D11VideoProcessor → IMFDXGIDeviceManager → Qualcomm VPU (zero silent CPU fallback), keeping sub-1% CPU and -1.2% game FPS impact while surviving Auto SR and mid-recording resolution switches with 0 dropped frames.",
+    image: "/media/project-adreno-recorder.svg",
+    imageAlt: "AdrenoRecorder zero-copy Qualcomm Adreno VPU pipeline card showing sub-1% CPU and -1.2% game FPS budget",
+    href: "https://github.com/AKMessi/adreno-recorder",
+    links: [
+      { href: "https://github.com/AKMessi/adreno-recorder/releases/latest", label: "ARM64 release (v1.2.0)" },
+      { href: "https://github.com/AKMessi/adreno-recorder", label: "open repo" }
+    ],
+    tier: "flagship"
+  },
+  {
+    id: "dual-amd-rec",
+    number: "08",
+    title: "DualAMDRec",
+    kind: "C++20 dual-AMD game recorder",
+    sentence: "Capture on an encoder-less RX 6400, encode HEVC on the Ryzen APU iGPU.",
+    detail: "Zero-hook, zero-dependency C++20 Windows 11 x64 game recorder (MIT) solving AMD's split-driver-branch AMF failure on dual-AMD rigs (RX 6400 / 6500 XT + Ryzen APU iGPU). Auto-resolves the matching DriverStore amfrtdrv64.dll via Display Class metadata, pairs DXGI Desktop Duplication with a custom HLSL BGRA→NV12 / 16-tap Lanczos2 / Bayer compute shader, AVX2 non-temporal transfers bypassing L3 cache to protect 1% lows, and a crash-safe Matroska (.mkv) muxer + NAL parser written from scratch.",
+    image: "/media/project-dual-amd-rec.svg",
+    imageAlt: "DualAMDRec pipeline diagram showing DXGI capture, HLSL compute shader, AVX2 non-temporal transfer, split-branch AMF fix, and custom MKV muxer",
+    href: "https://github.com/AKMessi/dual-amd-rec",
+    links: [
+      { href: "https://github.com/AKMessi/dual-amd-rec/releases/latest", label: "win64 release (v2.3.0)" },
+      { href: "https://github.com/AKMessi/dual-amd-rec", label: "open repo" }
+    ],
+    tier: "flagship"
+  },
+  {
+    id: "pulsemon",
+    number: "09",
+    title: "PulseMon",
+    kind: "bare-metal x64 + ARM64 monitor",
+    sentence: "Single-executable Windows performance monitor built directly on kernel ETW & hardware counters.",
+    detail: "Zero-installer, zero-runtime, zero-DLL C++20 Windows 10/11 performance monitor shipping native standalone executables for both x64 and ARM64. Measures game FPS, frametimes, and true 1% / 0.1% lows via Kernel ETW (DXGI/D3D9/DxgKrnl, anti-cheat safe), per-core clocks via CPUID + NtQuerySystemInformation + APERF/MPERF, and CPU thermals/power across HWiNFO SHM2, LibreHardwareMonitor, Windows EMI RAPL, AMD APU Die, and PawnIO.",
+    image: "/media/project-pulsemon.svg",
+    imageAlt: "PulseMon bare-metal Windows telemetry card covering Kernel ETW frametimes, CPUID/APERF clocks, and dual-arch x64 and ARM64 binaries",
+    href: "https://github.com/AKMessi/performance-monitor",
+    links: [
+      { href: "https://github.com/AKMessi/performance-monitor/releases/latest", label: "x64 / ARM64 release (v1.0.5)" },
+      { href: "https://github.com/AKMessi/performance-monitor", label: "open repo" }
+    ],
+    tier: "flagship"
+  },
+  {
     id: "lfm25-fable5",
     number: "06",
     title: "LFM2.5-230M Fable-5",
@@ -398,7 +464,7 @@ const allWorkItems: WorkItem[] = [
     image: "/media/project-npu-sr.png",
     imageAlt: "NPU-SR published test card enhanced to twice its original resolution using the Qualcomm NPU",
     href: "https://github.com/AKMessi/npu-sr",
-    tier: "flagship"
+    tier: "earlier"
   },
   {
     id: "kivarro",
@@ -432,7 +498,7 @@ const allWorkItems: WorkItem[] = [
     detail: "Cursor focus, zoom, chapters, keyboard overlay, motion cues. The screen stops looking dead.",
     image: "/media/project-smartie.webp",
     href: "https://github.com/AKMessi/smartie",
-    tier: "flagship"
+    tier: "earlier"
   },
   {
     id: "medvlm",
@@ -443,7 +509,7 @@ const allWorkItems: WorkItem[] = [
     detail: "Trained on roughly 3,400 X-rays on a free-tier Kaggle GPU. No lab, no budget, no drama. Just the architecture surviving contact with data.",
     image: "/media/project-medvlm.webp",
     href: "https://github.com/AKMessi/medvlm",
-    tier: "flagship"
+    tier: "earlier"
   },
   {
     id: "flash",
@@ -454,7 +520,7 @@ const allWorkItems: WorkItem[] = [
     detail: "Tile the work. Keep tiny statistics. Recompute what is cheaper than storing. That is the whole idea.",
     image: "/media/project-flash.webp",
     href: "https://github.com/AKMessi/flash-attn-from-scratch",
-    tier: "flagship"
+    tier: "earlier"
   },
   {
     id: "autograd",
@@ -513,18 +579,18 @@ export const earlierWorkItems: WorkItem[] = allWorkItems
   .map((item, index) => ({ ...item, number: String(workItems.length + index + 1).padStart(2, "0") }));
 
 export const nowEntries: NowEntry[] = [
+  { category: "bare metal", item: "Shipping zero-dependency C++20 Windows & silicon tools: npu-play (Hexagon NPU game upscaler), AdrenoRecorder (ARM64 VPU), DualAMDRec (split-branch AMF), and PulseMon (dual-arch x64/ARM64 kernel ETW monitor)." },
   { category: "research", item: "Weight-Space Programming & 4-bit/3-bit quantization survival in local reasoning LLMs—two verified papers and open code." },
+  { category: "open weights", item: "Post-training small local models like FFCraft-1.5B and LFM2.5-230M Fable-5, with 3.2k+ GGUF downloads across my Hugging Face releases." },
   { category: "ARCHITECTON", item: "Turning modern LLM architecture trade-offs into a live drag-and-drop workbench at llmarch.online." },
-  { category: "open weights", item: "Post-training small local models like FFCraft-1.5B and LFM2.5-230M Fable-5, with 1.8k+ GGUF downloads across my Hugging Face releases." },
   { category: "Vex Studio", item: "Scaling Vex (100+ stars) from a terminal video agent into a full browser + CLI AI video generation and editing studio." },
-  { category: "OpenView", item: "Building a clean-room open-source TradingView alternative with a Rust/WASM indicator, Pine compiler, and backtest core." },
-  { category: "writing", item: "Publishing deep dives on self-learning, LLM training, weight-space research, and open-weight benchmarks on Medium." },
+  { category: "writing", item: "Publishing deep dives on self-learning, small-model architectures like Nanbeige 4.3 3B, LLM training, and weight-space research on Medium." },
   { category: "learning", item: "The 10,000-hour ML problem: papers, implementations, experiments, and builds." },
   { category: "videos", item: "Machine Learning With Aaryan for ML. Aaryan Kakad for self-improvement and the life around the work." },
   { category: "mornings", item: "5 AM to 9 or 10 AM. Deep work before the day gets loud." },
   { category: "markets", item: "Stocks, crypto, commodities, and the habit of thinking in incentives." },
   { category: "training", item: "Gym every day. Code and weights both expose fake effort fast." },
-  { category: "direction", item: "Use ML as leverage. Build companies that solve real problems at scale." }
+  { category: "direction", item: "Use ML and systems engineering as leverage. Build things that solve real problems at scale." }
 ];
 
 export const galleryItems: GalleryItem[] = [
@@ -833,6 +899,42 @@ export const galleryItems: GalleryItem[] = [
     alt: "Weight-Space Programming and quantization survival research infographic"
   },
   {
+    src: "/media/project-npu-play.png",
+    kind: "image",
+    title: "npu-play",
+    caption: "0.76 ms GPU, Hexagon NPU",
+    meta: "project proof",
+    story: "Native Windows 11 ARM64 C++20 real-time neural game upscaler offloading super-resolution to the 45 TOPS Qualcomm Hexagon NPU with zero DLL injection.",
+    alt: "npu-play 4-way Mad Max comparison vs Native 900p and Windows Auto SR"
+  },
+  {
+    src: "/media/project-adreno-recorder.svg",
+    kind: "image",
+    title: "AdrenoRecorder",
+    caption: "541 KB native ARM64 VPU",
+    meta: "project proof",
+    story: "Zero-dependency Windows 11 ARM64 gameplay recorder strictly targeting the Qualcomm Adreno VPU with sub-1% CPU and -1.2% game FPS impact.",
+    alt: "AdrenoRecorder zero-copy Qualcomm Adreno VPU architecture card"
+  },
+  {
+    src: "/media/project-dual-amd-rec.svg",
+    kind: "image",
+    title: "DualAMDRec",
+    caption: "split-branch dual-AMD HEVC",
+    meta: "project proof",
+    story: "Zero-hook C++20 recorder capturing on an encoder-less RX 6400 and encoding HEVC on a Ryzen APU iGPU via automatic DriverStore AMF resolution, AVX2, and a custom MKV muxer.",
+    alt: "DualAMDRec dual-GPU architecture card"
+  },
+  {
+    src: "/media/project-pulsemon.svg",
+    kind: "image",
+    title: "PulseMon",
+    caption: "x64 + ARM64 kernel ETW",
+    meta: "project proof",
+    story: "Single-executable bare-metal Windows performance monitor built directly on Kernel ETW, CPUID/APERF/MPERF, and hardware thermal/power sensors.",
+    alt: "PulseMon bare-metal performance monitor card"
+  },
+  {
     src: "/media/project-vex-studio.png",
     kind: "image",
     title: "Vex Studio",
@@ -1072,8 +1174,8 @@ export const galleryItems: GalleryItem[] = [
 export const trailImages = [
   "/media/hero-formal.webp",
   "/media/hoodie-work.webp",
+  "/media/project-npu-play.png",
   "/media/project-architecton.png",
-  "/media/flash-point-closeup.webp",
   "/media/deadlift.webp",
   "/media/project-vex-studio.png"
 ];

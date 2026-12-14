@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">DualAMDRec — zero-hook dual-AMD Windows 11 game recorder</title>
+  <desc id="desc">Architecture card for DualAMDRec showing DXGI capture on an encoder-less AMD discrete GPU, AVX2 non-temporal transfer, split-branch DriverStore AMF resolution on the Ryzen APU iGPU, and a crash-safe from-scratch MKV muxer.</desc>
+  <rect width="1200" height="800" fill="#fff7c8"/>
+  <g fill="none" stroke="#111027" stroke-opacity=".08"><path d="M0 200H1200M0 400H1200M0 600H1200M200 0V800M400 0V800M600 0V800M800 0V800M1000 0V800"/></g>
+  <g font-family="monospace" fill="#111027">
+    <text x="72" y="100" font-size="20" letter-spacing="4">C++20 / DIRECTX 11 · HLSL · AVX2 · SPLIT-BRANCH AMF</text>
+    <text x="68" y="204" font-size="90">DualAMDRec</text>
+    <text x="72" y="260" font-size="25">Capture on encoder-less dGPU, encode HEVC on the Ryzen APU iGPU.</text>
+    <rect x="72" y="328" width="1056" height="340" rx="8" fill="#111027"/>
+    <g fill="#fff7c8" font-size="20">
+      <text x="112" y="380" fill="#8dff7a">DUAL-GPU PIPELINE  (RX 6400 / 6500 XT -&gt; RYZEN IGPU VCN)</text>
+      <text x="112" y="438">01  Capture   DXGI Desktop Duplication + DWM PLL (anti-cheat safe)</text>
+      <text x="112" y="478">02  Shader    HLSL cs_5_0 BGRA-&gt;NV12 · 16-tap Lanczos2 · Bayer</text>
+      <text x="112" y="518">03  Transfer  AVX2 VMOVNTDQA/VMOVNTDQ bypass L3 + lock-free SPSC</text>
+      <text x="112" y="558">04  AMF Fix   Auto-resolves split-branch DriverStore amfrtdrv64.dll</text>
+      <text x="112" y="598" fill="#ffef63">05  Container From-scratch crash-safe MKV muxer + NAL parser + WASAPI</text>
+      <text x="112" y="638" fill="#8dff7a">MIT LICENSE  |  751 KB ZERO-DEP BUILD  |  V2.3.0 CI RELEASE</text>
+    </g>
+    <text x="72" y="734" font-size="19">ZERO HOOKS / ZERO EXTERNAL RUNTIME DLLS / WINDOWS 11 X64</text>
+  </g>
+</svg>
