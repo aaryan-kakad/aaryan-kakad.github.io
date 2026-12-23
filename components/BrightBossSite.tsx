@@ -5,9 +5,9 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "@studio-freight/lenis";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
-import { articles, earlierWorkItems, galleryItems, nowEntries, storyBeats, trailImages, workItems, type GalleryItem, type WorkItem } from "@/data/site";
+import { articles, earlierWorkItems, galleryItems, nowEntries, publications, researchProfiles, storyBeats, trailImages, workItems, type GalleryItem, type WorkItem } from "@/data/site";
 
-const navItems = ["story", "made", "writing", "moments", "now"];
+const navItems = ["story", "made", "papers", "writing", "moments", "now"];
 const konami = ["ArrowUp", "ArrowUp", "ArrowDown", "ArrowDown", "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowRight", "b", "a"];
 const mediaTypeFor = (src: string) => (src.toLowerCase().endsWith(".mp4") ? "video/mp4" : "video/webm");
 const momentGroups = [
@@ -871,6 +871,72 @@ export function BrightBossSite() {
             </div>
           </section>
 
+          <section id="papers" className="papers-section" aria-labelledby="papers-heading">
+            <div className="section-head">
+              <p className="eyebrow fade-line">publications / alphaXiv · ORCID · Google Scholar</p>
+              <h2 id="papers-heading" className="word-reveal" aria-label="Published preprints with DOIs.">
+                {splitWords("Published preprints with DOIs.")}
+              </h2>
+              <p className="section-note fade-line">
+                Independent ML research on zero-gradient Weight-Space Programming and low-bit quantization survival—indexed across alphaXiv, ORCID, and Google Scholar with full code and verification logs.
+              </p>
+            </div>
+            <div className="publications-card fade-line">
+              <div className="research-profiles-bar">
+                <span className="research-profiles-label">researcher profiles</span>
+                <div className="research-profiles-links">
+                  {researchProfiles.map((profile) => (
+                    <a
+                      key={profile.href}
+                      className="research-profile-pill"
+                      href={profile.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <strong>{profile.label}</strong>
+                      <span>{profile.handle}</span>
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  ))}
+                </div>
+              </div>
+              <div className="publication-grid">
+                {publications.map((paper) => (
+                  <article className="publication-item" key={paper.id}>
+                    <div className="publication-meta">
+                      <span>{paper.venue}</span>
+                      <time dateTime={paper.date}>{paper.dateLabel}</time>
+                    </div>
+                    <div className="publication-body">
+                      <span className="writing-index" aria-hidden="true">{paper.number}</span>
+                      <h3>
+                        <a href={paper.doiHref} target="_blank" rel="noopener noreferrer">
+                          {paper.title}
+                        </a>
+                      </h3>
+                      <p>{paper.summary}</p>
+                    </div>
+                    <div className="publication-footer">
+                      <a
+                        className="publication-doi"
+                        href={paper.doiHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Open DOI ${paper.doi} (opens in a new tab)`}
+                      >
+                        DOI: {paper.doi} <span aria-hidden="true">↗</span>
+                      </a>
+                      <div className="publication-actions">
+                        <a href={paper.alphaxivHref} target="_blank" rel="noopener noreferrer">alphaXiv ↗</a>
+                        <a href={paper.pdfHref} target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                      </div>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </div>
+          </section>
+
           <section id="writing" className="writing-section" aria-labelledby="writing-heading">
             <div className="section-head">
               <p className="eyebrow fade-line">writing / notes from the work</p>
@@ -954,7 +1020,7 @@ export function BrightBossSite() {
 
           <section id="now" className="now-section">
             <div className="section-head">
-              <p className="eyebrow fade-line">now / updated <time dateTime="2026-12-15">15 Dec 2026</time></p>
+              <p className="eyebrow fade-line">now / updated <time dateTime="2026-12-23">23 Dec 2026</time></p>
               <h2 className="word-reveal" aria-label="Current loop.">
                 {splitWords("Current loop.")}
               </h2>
@@ -978,6 +1044,9 @@ export function BrightBossSite() {
             <div className="closing-links fade-line">
               <a ref={helloRef} href="mailto:aaryankakad1@gmail.com" className="magnetic primary-action">Email me</a>
               <a href="https://github.com/AKMessi" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://www.alphaxiv.org/@aaryan-kakad" target="_blank" rel="noopener noreferrer">alphaXiv</a>
+              <a href="https://orcid.org/0009-0002-5198-3732" target="_blank" rel="noopener noreferrer">ORCID</a>
+              <a href="https://scholar.google.com/citations?user=KFzV4pQAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
               <a href="https://huggingface.co/AKMESSI" target="_blank" rel="noreferrer">Hugging Face</a>
               <a href="https://medium.com/@kakadaaryan10" target="_blank" rel="noopener noreferrer">Medium</a>
               <a href="https://x.com/aaryan_kakad" target="_blank" rel="noreferrer">X</a>

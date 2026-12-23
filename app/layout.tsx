@@ -40,33 +40,69 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  const personId = `${siteUrl}/#person`;
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Person",
-    name: "Aaryan Kakad",
-    url: siteUrl,
-    sameAs: [
-      "https://medium.com/@kakadaaryan10",
-      "https://github.com/AKMessi",
-      "https://huggingface.co/AKMESSI",
-      "https://x.com/aaryan_kakad",
-      "https://www.linkedin.com/in/aaryankakad/"
-    ],
-    knowsAbout: [
-      "machine learning",
-      "weight-space programming",
-      "quantization",
-      "C++20",
-      "NPU systems",
-      "DirectX 11",
-      "Windows ARM64",
-      "AI agents",
-      "local inference",
-      "Rust",
-      "computer vision",
-      "markets",
-      "research papers",
-      "systems"
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": personId,
+        name: "Aaryan Kakad",
+        url: siteUrl,
+        identifier: "https://orcid.org/0009-0002-5198-3732",
+        sameAs: [
+          "https://www.alphaxiv.org/@aaryan-kakad",
+          "https://orcid.org/0009-0002-5198-3732",
+          "https://scholar.google.com/citations?user=KFzV4pQAAAAJ&hl=en",
+          "https://medium.com/@kakadaaryan10",
+          "https://github.com/AKMessi",
+          "https://huggingface.co/AKMESSI",
+          "https://x.com/aaryan_kakad",
+          "https://www.linkedin.com/in/aaryankakad/"
+        ],
+        knowsAbout: [
+          "machine learning",
+          "weight-space programming",
+          "quantization",
+          "C++20",
+          "NPU systems",
+          "DirectX 11",
+          "Windows ARM64",
+          "AI agents",
+          "local inference",
+          "Rust",
+          "computer vision",
+          "markets",
+          "research papers",
+          "systems"
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        name: "The Greedy-Perturbation Illusion and Zero-Gradient Control-Flow Compilation in Weight Space",
+        author: { "@id": personId },
+        datePublished: "2026-12-23",
+        identifier: "https://doi.org/10.83249/kwn0-9b42",
+        url: "https://doi.org/10.83249/kwn0-9b42",
+        sameAs: [
+          "https://doi.org/10.83249/kwn0-9b42",
+          "https://www.alphaxiv.org/abs/2612.weight-space-control-flow-compilation"
+        ],
+        isPartOf: { "@type": "Periodical", name: "alphaXiv" }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        name: "The Quantization Cliff of Weight-Space Programming: Universal Hardware-Aligned Block Embedding and Post-Quantization Healing",
+        author: { "@id": personId },
+        datePublished: "2026-12-23",
+        identifier: "https://doi.org/10.83249/mhpr-xb21",
+        url: "https://doi.org/10.83249/mhpr-xb21",
+        sameAs: [
+          "https://doi.org/10.83249/mhpr-xb21",
+          "https://www.alphaxiv.org/abs/2612.quantization-cliff-weight-space-programming"
+        ],
+        isPartOf: { "@type": "Periodical", name: "alphaXiv" }
+      }
     ]
   };
 

@@ -51,6 +51,73 @@ export type NowEntry = {
   since?: string;
 };
 
+export type PublicationItem = {
+  id: string;
+  number: string;
+  title: string;
+  venue: string;
+  date: string;
+  dateLabel: string;
+  doi: string;
+  doiHref: string;
+  alphaxivHref: string;
+  pdfHref: string;
+  summary: string;
+};
+
+export type ResearchProfile = {
+  label: string;
+  handle: string;
+  href: string;
+};
+
+export const researchProfiles: ResearchProfile[] = [
+  {
+    label: "alphaXiv",
+    handle: "@aaryan-kakad",
+    href: "https://www.alphaxiv.org/@aaryan-kakad"
+  },
+  {
+    label: "ORCID",
+    handle: "0009-0002-5198-3732",
+    href: "https://orcid.org/0009-0002-5198-3732"
+  },
+  {
+    label: "Google Scholar",
+    handle: "Aaryan Kakad",
+    href: "https://scholar.google.com/citations?user=KFzV4pQAAAAJ&hl=en"
+  }
+];
+
+export const publications: PublicationItem[] = [
+  {
+    id: "wsp-paper-1",
+    number: "01",
+    title: "The Greedy-Perturbation Illusion and Zero-Gradient Control-Flow Compilation in Weight Space",
+    venue: "alphaXiv Preprint",
+    date: "2026-12-23",
+    dateLabel: "Dec 2026",
+    doi: "10.83249/kwn0-9b42",
+    doiHref: "https://doi.org/10.83249/kwn0-9b42",
+    alphaxivHref: "https://www.alphaxiv.org/abs/2612.weight-space-control-flow-compilation",
+    pdfHref: "https://github.com/AKMessi/weight-space-programming/blob/main/papers/Paper1_Greedy_Perturbation_Illusion_and_Zero_Gradient_WSP_Kakad2026.pdf",
+    summary: "Exposes the Greedy-Perturbation Illusion and Final-Answer Echo Trap in local reasoning LLMs, maps the universal 10×–35× late-MLP surge and Virtual Constant-1 Bias Register, and introduces oblique_res & BA-WSC (#1 across 3 architectures, pooled p = 0.000130; zero-shot ARC-100 +15 pp, p = 0.0003)."
+  },
+  {
+    id: "wsp-paper-2",
+    number: "02",
+    title: "The Quantization Cliff of Weight-Space Programming: Universal Hardware-Aligned Block Embedding and Post-Quantization Healing",
+    venue: "alphaXiv Preprint",
+    date: "2026-12-23",
+    dateLabel: "Dec 2026",
+    doi: "10.83249/mhpr-xb21",
+    doiHref: "https://doi.org/10.83249/mhpr-xb21",
+    alphaxivHref: "https://www.alphaxiv.org/abs/2612.quantization-cliff-weight-space-programming",
+    pdfHref: "https://github.com/AKMessi/weight-space-programming/blob/main/papers/Paper2_Quantization_Cliff_and_BA_WSC_Kakad2026.pdf",
+    summary: "Characterizes the Scale-Dependent Quantization Loop Cliff (2.3×–8.2× loops), proves hardware-aligned block embedding on real llama-quantize (cos = 0.996–0.99984, 4,514×–16,685× lower collateral), introduces PQ-BA-WSC (#1 at 3-bit, p = 0.0044), and proves the replicated behavioral double crossover (Fisher p = 0.00210)."
+  }
+];
+
 export const storyBeats: StoryBeat[] = [
   {
     id: "early-details",
@@ -290,9 +357,9 @@ const allWorkItems: WorkItem[] = [
     linkLabel: "interactive site",
     links: [
       { href: "https://akmessi.github.io/weight-space-programming/", label: "research site" },
-      { href: "https://github.com/AKMessi/weight-space-programming", label: "open repo" },
-      { href: "https://github.com/AKMessi/weight-space-programming/blob/main/papers/Paper1_Greedy_Perturbation_Illusion_and_Zero_Gradient_WSP_Kakad2026.pdf", label: "paper 1 pdf" },
-      { href: "https://github.com/AKMessi/weight-space-programming/blob/main/papers/Paper2_Quantization_Cliff_and_BA_WSC_Kakad2026.pdf", label: "paper 2 pdf" }
+      { href: "https://doi.org/10.83249/kwn0-9b42", label: "paper 1 doi" },
+      { href: "https://doi.org/10.83249/mhpr-xb21", label: "paper 2 doi" },
+      { href: "https://github.com/AKMessi/weight-space-programming", label: "open repo" }
     ],
     relatedArticleId: "wsp-research",
     tier: "flagship"
@@ -580,7 +647,7 @@ export const earlierWorkItems: WorkItem[] = allWorkItems
 
 export const nowEntries: NowEntry[] = [
   { category: "bare metal", item: "Shipping zero-dependency C++20 Windows & silicon tools: npu-play (Hexagon NPU game upscaler), AdrenoRecorder (ARM64 VPU), DualAMDRec (split-branch AMF), and PulseMon (dual-arch x64/ARM64 kernel ETW monitor)." },
-  { category: "research", item: "Weight-Space Programming & 4-bit/3-bit quantization survival in local reasoning LLMs—two verified papers and open code." },
+  { category: "research", item: "Weight-Space Programming & 4-bit/3-bit quantization survival in local reasoning LLMs—both papers now live on alphaXiv with DOIs (10.83249/kwn0-9b42 & 10.83249/mhpr-xb21), ORCID, and Google Scholar." },
   { category: "open weights", item: "Post-training small local models like FFCraft-1.5B and LFM2.5-230M Fable-5, with 3.2k+ GGUF downloads across my Hugging Face releases." },
   { category: "ARCHITECTON", item: "Turning modern LLM architecture trade-offs into a live drag-and-drop workbench at llmarch.online." },
   { category: "Vex Studio", item: "Scaling Vex (100+ stars) from a terminal video agent into a full browser + CLI AI video generation and editing studio." },
