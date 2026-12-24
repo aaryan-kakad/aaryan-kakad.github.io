@@ -62,6 +62,7 @@ export type PublicationItem = {
   doiHref: string;
   alphaxivHref: string;
   pdfHref: string;
+  codeHref?: string;
   summary: string;
 };
 
@@ -101,6 +102,7 @@ export const publications: PublicationItem[] = [
     doiHref: "https://doi.org/10.83249/kwn0-9b42",
     alphaxivHref: "https://www.alphaxiv.org/abs/2612.weight-space-control-flow-compilation",
     pdfHref: "https://github.com/AKMessi/weight-space-programming/blob/main/papers/Paper1_Greedy_Perturbation_Illusion_and_Zero_Gradient_WSP_Kakad2026.pdf",
+    codeHref: "https://github.com/AKMessi/weight-space-programming",
     summary: "Exposes the Greedy-Perturbation Illusion and Final-Answer Echo Trap in local reasoning LLMs, maps the universal 10×–35× late-MLP surge and Virtual Constant-1 Bias Register, and introduces oblique_res & BA-WSC (#1 across 3 architectures, pooled p = 0.000130; zero-shot ARC-100 +15 pp, p = 0.0003)."
   },
   {
@@ -114,7 +116,22 @@ export const publications: PublicationItem[] = [
     doiHref: "https://doi.org/10.83249/mhpr-xb21",
     alphaxivHref: "https://www.alphaxiv.org/abs/2612.quantization-cliff-weight-space-programming",
     pdfHref: "https://github.com/AKMessi/weight-space-programming/blob/main/papers/Paper2_Quantization_Cliff_and_BA_WSC_Kakad2026.pdf",
+    codeHref: "https://github.com/AKMessi/weight-space-programming",
     summary: "Characterizes the Scale-Dependent Quantization Loop Cliff (2.3×–8.2× loops), proves hardware-aligned block embedding on real llama-quantize (cos = 0.996–0.99984, 4,514×–16,685× lower collateral), introduces PQ-BA-WSC (#1 at 3-bit, p = 0.0044), and proves the replicated behavioral double crossover (Fisher p = 0.00210)."
+  },
+  {
+    id: "foodmini-paper-3",
+    number: "03",
+    title: "FoodMini-2B v2: Decoupled Contract Post-Training, Verifiable USDA-in-the-Loop RLVR, and Conformal Calibration for On-Device Food Vision-Language Models",
+    venue: "alphaXiv Preprint",
+    date: "2026-12-24",
+    dateLabel: "Dec 2026",
+    doi: "10.83249/pydw-1j71",
+    doiHref: "https://doi.org/10.83249/pydw-1j71",
+    alphaxivHref: "https://www.alphaxiv.org/abs/2612.foodmini",
+    pdfHref: "https://www.alphaxiv.org/abs/2612.foodmini.pdf",
+    codeHref: "https://github.com/AKMessi/foodmini-2b",
+    summary: "Apache-2.0 on-device (~1.3–1.5 GB 4/5-bit GGUF) food VLM built on Qwen3.5-2B combining decoupled schema post-training, verifiable USDA-in-the-loop RLVR across 13,545 FoodData Central records, and split conformal 90% mass intervals. On untouched eval (n = 768): 100% JSON validity, 98.95% balanced accuracy, 16.50 g visible mass MAE (44% below baseline), 61.90 kcal MAE, and 0.35 s Q4_K_M latency—trained end-to-end for ~$7–$10."
   }
 ];
 
@@ -647,7 +664,7 @@ export const earlierWorkItems: WorkItem[] = allWorkItems
 
 export const nowEntries: NowEntry[] = [
   { category: "bare metal", item: "Shipping zero-dependency C++20 Windows & silicon tools: npu-play (Hexagon NPU game upscaler), AdrenoRecorder (ARM64 VPU), DualAMDRec (split-branch AMF), and PulseMon (dual-arch x64/ARM64 kernel ETW monitor)." },
-  { category: "research", item: "Weight-Space Programming & 4-bit/3-bit quantization survival in local reasoning LLMs—both papers now live on alphaXiv with DOIs (10.83249/kwn0-9b42 & 10.83249/mhpr-xb21), ORCID, and Google Scholar." },
+  { category: "research", item: "Three independent ML preprints live on alphaXiv with DOIs (Weight-Space Programming Papers 1 & 2 + FoodMini-2B v2), linked across ORCID and Google Scholar." },
   { category: "open weights", item: "Post-training small local models like FFCraft-1.5B and LFM2.5-230M Fable-5, with 3.2k+ GGUF downloads across my Hugging Face releases." },
   { category: "ARCHITECTON", item: "Turning modern LLM architecture trade-offs into a live drag-and-drop workbench at llmarch.online." },
   { category: "Vex Studio", item: "Scaling Vex (100+ stars) from a terminal video agent into a full browser + CLI AI video generation and editing studio." },

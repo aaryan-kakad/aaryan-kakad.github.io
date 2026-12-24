@@ -102,6 +102,19 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           "https://www.alphaxiv.org/abs/2612.quantization-cliff-weight-space-programming"
         ],
         isPartOf: { "@type": "Periodical", name: "alphaXiv" }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        name: "FoodMini-2B v2: Decoupled Contract Post-Training, Verifiable USDA-in-the-Loop RLVR, and Conformal Calibration for On-Device Food Vision-Language Models",
+        author: { "@id": personId },
+        datePublished: "2026-12-24",
+        identifier: "https://doi.org/10.83249/pydw-1j71",
+        url: "https://doi.org/10.83249/pydw-1j71",
+        sameAs: [
+          "https://doi.org/10.83249/pydw-1j71",
+          "https://www.alphaxiv.org/abs/2612.foodmini"
+        ],
+        isPartOf: { "@type": "Periodical", name: "alphaXiv" }
       }
     ]
   };

@@ -878,7 +878,7 @@ export function BrightBossSite() {
                 {splitWords("Published preprints with DOIs.")}
               </h2>
               <p className="section-note fade-line">
-                Independent ML research on zero-gradient Weight-Space Programming and low-bit quantization survival—indexed across alphaXiv, ORCID, and Google Scholar with full code and verification logs.
+                Independent ML research spanning zero-gradient Weight-Space Programming, low-bit quantization survival, and on-device vision-language post-training—indexed across alphaXiv, ORCID, and Google Scholar with full code and verification logs.
               </p>
             </div>
             <div className="publications-card fade-line">
@@ -929,6 +929,7 @@ export function BrightBossSite() {
                       <div className="publication-actions">
                         <a href={paper.alphaxivHref} target="_blank" rel="noopener noreferrer">alphaXiv ↗</a>
                         <a href={paper.pdfHref} target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                        {paper.codeHref ? <a href={paper.codeHref} target="_blank" rel="noopener noreferrer">Code ↗</a> : null}
                       </div>
                     </div>
                   </article>
@@ -1020,7 +1021,7 @@ export function BrightBossSite() {
 
           <section id="now" className="now-section">
             <div className="section-head">
-              <p className="eyebrow fade-line">now / updated <time dateTime="2026-12-23">23 Dec 2026</time></p>
+              <p className="eyebrow fade-line">now / updated <time dateTime="2026-12-25">25 Dec 2026</time></p>
               <h2 className="word-reveal" aria-label="Current loop.">
                 {splitWords("Current loop.")}
               </h2>
