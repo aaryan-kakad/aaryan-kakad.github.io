@@ -878,7 +878,7 @@ export function BrightBossSite() {
                 {splitWords("Published preprints with DOIs.")}
               </h2>
               <p className="section-note fade-line">
-                Independent ML research spanning zero-gradient Weight-Space Programming, low-bit quantization survival, and on-device vision-language post-training—indexed across alphaXiv, ORCID, and Google Scholar with full code and verification logs.
+                Independent ML research spanning zero-gradient Weight-Space Programming, low-bit quantization survival, on-device vision-language post-training, and consumer dual-GPU LLM inference—indexed across alphaXiv, ORCID, and Google Scholar with full code and verification logs.
               </p>
             </div>
             <div className="publications-card fade-line">
@@ -1021,7 +1021,7 @@ export function BrightBossSite() {
 
           <section id="now" className="now-section">
             <div className="section-head">
-              <p className="eyebrow fade-line">now / updated <time dateTime="2026-12-25">25 Dec 2026</time></p>
+              <p className="eyebrow fade-line">now / updated <time dateTime="2026-12-30">30 Dec 2026</time></p>
               <h2 className="word-reveal" aria-label="Current loop.">
                 {splitWords("Current loop.")}
               </h2>

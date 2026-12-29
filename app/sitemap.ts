@@ -6,7 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: "https://aaryan-kakad.github.io",
-      lastModified: new Date("2026-12-25"),
+      lastModified: new Date("2026-12-30"),
       changeFrequency: "monthly",
       priority: 1
     }

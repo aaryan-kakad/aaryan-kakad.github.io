@@ -115,6 +115,19 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           "https://www.alphaxiv.org/abs/2612.foodmini"
         ],
         isPartOf: { "@type": "Periodical", name: "alphaXiv" }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        name: "The Hidden Cliffs of Consumer LLM Inference: Four-Tier Heterogeneous Offloading, Frequency-Gated MoE Caching, and Speculative Dispatch Laws for 30B–55.5B Models on 4 GB Dual-GPU Silicon",
+        author: { "@id": personId },
+        datePublished: "2026-12-30",
+        identifier: "https://doi.org/10.83249/r55a-j372",
+        url: "https://doi.org/10.83249/r55a-j372",
+        sameAs: [
+          "https://doi.org/10.83249/r55a-j372",
+          "https://www.alphaxiv.org/abs/2612.consumer-llm-inference"
+        ],
+        isPartOf: { "@type": "Periodical", name: "alphaXiv" }
       }
     ]
   };

@@ -132,6 +132,20 @@ export const publications: PublicationItem[] = [
     pdfHref: "https://www.alphaxiv.org/abs/2612.foodmini.pdf",
     codeHref: "https://github.com/AKMessi/foodmini-2b",
     summary: "Apache-2.0 on-device (~1.3–1.5 GB 4/5-bit GGUF) food VLM built on Qwen3.5-2B combining decoupled schema post-training, verifiable USDA-in-the-loop RLVR across 13,545 FoodData Central records, and split conformal 90% mass intervals. On untouched eval (n = 768): 100% JSON validity, 98.95% balanced accuracy, 16.50 g visible mass MAE (44% below baseline), 61.90 kcal MAE, and 0.35 s Q4_K_M latency—trained end-to-end for ~$7–$10."
+  },
+  {
+    id: "consumer-llm-paper-4",
+    number: "04",
+    title: "The Hidden Cliffs of Consumer LLM Inference: Four-Tier Heterogeneous Offloading, Frequency-Gated MoE Caching, and Speculative Dispatch Laws for 30B–55.5B Models on 4 GB Dual-GPU Silicon",
+    venue: "alphaXiv Preprint",
+    date: "2026-12-30",
+    dateLabel: "Dec 2026",
+    doi: "10.83249/r55a-j372",
+    doiHref: "https://doi.org/10.83249/r55a-j372",
+    alphaxivHref: "https://www.alphaxiv.org/abs/2612.consumer-llm-inference",
+    pdfHref: "https://www.alphaxiv.org/abs/2612.consumer-llm-inference.pdf",
+    codeHref: "https://github.com/AKMessi/local-model-experimentation",
+    summary: "Deploys 30B–55.5B frontier LLMs interactively on an entry-level 4 GB RX 6400 + Vega 8 APU + 16 GiB DDR4 + NVMe desktop across Windows 11 (AMDVLK) and Ubuntu 26.04 (Mesa RADV). Hits 12.20 tok/s decode (11.89 tok/s at 32K) and 76.0 tok/s 10.6K repo prefill (17× vs 3B) on 55.5B Qwen4-35B-A3B, 2.32× faster wall-clock on 26.4B looped-MoE Inkling-2-Mini (8/12 gauntlet), and upstreamed llama.cpp PR #36197."
   }
 ];
 
@@ -664,7 +678,7 @@ export const earlierWorkItems: WorkItem[] = allWorkItems
 
 export const nowEntries: NowEntry[] = [
   { category: "bare metal", item: "Shipping zero-dependency C++20 Windows & silicon tools: npu-play (Hexagon NPU game upscaler), AdrenoRecorder (ARM64 VPU), DualAMDRec (split-branch AMF), and PulseMon (dual-arch x64/ARM64 kernel ETW monitor)." },
-  { category: "research", item: "Three independent ML preprints live on alphaXiv with DOIs (Weight-Space Programming Papers 1 & 2 + FoodMini-2B v2), linked across ORCID and Google Scholar." },
+  { category: "research", item: "Four independent ML preprints live on alphaXiv with DOIs (Weight-Space Programming Papers 1 & 2, FoodMini-2B v2, and Consumer LLM Inference on 4 GB Dual-GPU Silicon + llama.cpp PR #36197), linked across ORCID and Google Scholar." },
   { category: "open weights", item: "Post-training small local models like FFCraft-1.5B and LFM2.5-230M Fable-5, with 3.2k+ GGUF downloads across my Hugging Face releases." },
   { category: "ARCHITECTON", item: "Turning modern LLM architecture trade-offs into a live drag-and-drop workbench at llmarch.online." },
   { category: "Vex Studio", item: "Scaling Vex (100+ stars) from a terminal video agent into a full browser + CLI AI video generation and editing studio." },
